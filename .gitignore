@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+
+# local data, created on first run
+users.json
+expenses.json
+*.tmp
