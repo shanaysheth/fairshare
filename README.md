@@ -94,4 +94,4 @@ docs/
 
 ## Course context
 
-Built individually for the Web System Development course in the B.Sc. (Hons) Computer Science programme at FLAME University, Pune. It was improved after grading: fixes to expense entry, amount checks, money handling, password storage, message framing and locking, plus the tests.
+Built individually for the Web Systems Principles course in the B.Sc. (Hons) Computer Science programme at FLAME University, Pune. It was improved after grading: fixes to expense entry, amount checks, money handling, password storage, message framing and locking, plus the tests.
